@@ -1,13 +1,10 @@
 import logo from './logo.svg';
 import './App.css';
-
+import './jsx/inicio';
+//archivo principal tratado como main para hacer el codigo correspondiente.
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        
-      </header>
     </div>
   );
 }
