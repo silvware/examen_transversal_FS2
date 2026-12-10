@@ -4,12 +4,11 @@ import Nav from 'react-bootstrap/Nav';
 export default function UserNavBar() {
     return (
         <Navbar bg="dark" variant="dark">
-            <Navbar.Brand href="../usr/inicio">Cafeteria Mil Sabores</Navbar.Brand>
-                <Nav className= "CafeteriaMilSabores">
-                    <Nav.Link href="../usr/inicio">Inicio</Nav.Link>
-                    <Nav.Link href="#productos">Productos</Nav.Link>
-                    <Nav.Link href="../usr/sobreNosotros">Sobre Nosotros</Nav.Link>
-                </Nav>
+            <Nav className= "CafeteriaMilSabores">
+                <Nav.Link href="../usr/inicio">Inicio</Nav.Link>
+                <Nav.Link href="#productos">Productos</Nav.Link>
+                <Nav.Link href="../usr/sobreNosotros">Sobre Nosotros</Nav.Link>
+            </Nav>
         </Navbar>
     );
 };

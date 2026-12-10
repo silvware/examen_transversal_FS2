@@ -11,5 +11,6 @@ const PaginaInicio=(
 createRoot(document.getElementById('startpage')).render(
     PaginaInicio
 )
+export default PaginaInicio 
 /*Subestíme a react, es facil una vez le agarras el ritmo*/
 /*TODO: mejorar la pagina de inicio hasta tener algo decente.*/
