@@ -1,2 +1,5 @@
 /* Archivo para colores y fuentes de la pagina.*/
-
+.colorBarra{
+    background-color:bisque;
+    color:chocolate;
+}

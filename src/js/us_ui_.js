@@ -1,5 +1,6 @@
 import Navbar from 'react-bootstrap/Navbar';
 import Nav from 'react-bootstrap/Nav';
+import colorBarra from '../css/style.css';
 // Barra de Navegacion del usuario
 export default function UserNavBar() {
     return (
