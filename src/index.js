@@ -2,8 +2,8 @@ import React from 'react';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import ReactDOM from 'react-dom/client';
 import './css/index.css';
-import PaginaInicio from '../usr/inicio';
-import reportWebVitals from '../reportWebVitals';
+import PaginaInicio from './usr/inicio';
+import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
