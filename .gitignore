@@ -11,6 +11,12 @@
 # production
 /build
 
+# base de datos local portable
+/.mysql
+
+# secretos locales (Gmail y Google OAuth)
+/backend/local.properties
+
 # misc
 .DS_Store
 .env.local

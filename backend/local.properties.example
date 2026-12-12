@@ -1,0 +1,22 @@
+# Copia este archivo como local.properties y completa los valores reales.
+# local.properties está ignorado por git y nunca se sube al repositorio.
+
+# --- Google OAuth ---
+# Google Cloud Console > APIs y servicios > Credenciales
+# Tipo: ID de cliente de OAuth 2.0 > Aplicación web
+# URI de redirección autorizado:
+#   http://localhost:8080/login/oauth2/code/google
+spring.security.oauth2.client.registration.google.client-id=TU_CLIENT_ID
+spring.security.oauth2.client.registration.google.client-secret=TU_CLIENT_SECRET
+spring.security.oauth2.client.registration.google.scope=openid,profile,email
+
+# --- Gmail SMTP ---
+# La cuenta de Gmail debe tener verificación en dos pasos.
+# Luego se crea una "Contraseña de aplicación" de 16 caracteres en:
+#   Cuenta de Google > Seguridad > Contraseñas de aplicaciones
+spring.mail.username=rloquenderobmine@gmail.com
+spring.mail.password=kayzgyhvexyfyaya
+app.mail.enabled=true
+
+# Opcional: remitente visible. Por defecto se usa spring.mail.username.
+# app.mail.from=tu-correo@gmail.com

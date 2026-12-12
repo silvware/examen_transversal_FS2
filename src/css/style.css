@@ -1,5 +1,220 @@
-/* Archivo para colores y fuentes de la pagina.*/
-.colorBarra{
-    background-color:bisque;
-    color:chocolate;
+/* Archivo para colores y fuentes de la página. */
+
+/* ------------------------------------------------------------------
+ * Barra de navegación (usuario y administrador)
+ * El usuario usa chocolate con texto bisque.
+ * ------------------------------------------------------------------ */
+.navbar.colorBarra {
+    background-color: chocolate;
+    --bs-navbar-color: bisque;
+    --bs-navbar-hover-color: #fff4e6;
+    --bs-navbar-active-color: #ffffff;
+    --bs-navbar-brand-color: bisque;
+    --bs-navbar-brand-hover-color: #ffffff;
+}
+
+/* La barra de administración usa un chocolate más oscuro y texto crema,
+ * para diferenciarse de la barra del sitio público sin cambiar esta última.
+ */
+.navbar.colorBarraAdmin {
+    background-color: #4a2b12;
+    --bs-navbar-color: #fff8e7;
+    --bs-navbar-hover-color: #fffdf0;
+    --bs-navbar-active-color: #ffffff;
+    --bs-navbar-brand-color: #fff8e7;
+    --bs-navbar-brand-hover-color: #ffffff;
+}
+
+.navbar.colorBarraAdmin .navbar-toggler {
+    border-color: #fff8e7;
+}
+
+.navbar.colorBarraAdmin .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.navbar.colorBarra .navbar-toggler {
+    border-color: bisque;
+}
+
+/* El icono del botón de menú es oscuro por defecto; lo aclaramos
+ * para que se vea sobre el fondo chocolate. */
+.navbar.colorBarra .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.navbar.colorBarra .nav-link.active {
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* ------------------------------------------------------------------
+ * Sitio público (usuario)
+ * ------------------------------------------------------------------ */
+.layoutUsuario {
+    min-height: 100vh;
+    background-color: bisque;
+}
+
+/* Tarjeta de bienvenida de la página de inicio. */
+.heroPasteleria {
+    background-color: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(210, 105, 30, 0.35);
+    border-radius: 1rem;
+    padding: 3rem 1.5rem;
+}
+
+.heroPasteleria h1 {
+    color: chocolate;
+}
+
+/* Entradas del blog de inicio (solo lectura). */
+.entradaBlog {
+    background-color: rgba(255, 255, 255, 0.75);
+    border: 1px solid rgba(210, 105, 30, 0.25);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.entradaBlog:last-child {
+    margin-bottom: 0;
+}
+
+.entradaBlog h2 {
+    color: #6b3e26;
+    font-size: 1.35rem;
+}
+
+.fechaBlog {
+    color: #8a5a3b;
+    font-size: 0.875rem;
+    margin-bottom: 0.75rem;
+}
+
+/* Botón con los colores de la pastelería. */
+.btnChocolate {
+    background-color: chocolate;
+    border-color: chocolate;
+    color: bisque;
+}
+
+.btnChocolate:hover,
+.btnChocolate:focus {
+    background-color: #a0522d;
+    border-color: #a0522d;
+    color: #ffffff;
+}
+
+/* ------------------------------------------------------------------
+ * Inicio de sesión y registro
+ * ------------------------------------------------------------------ */
+.formularioAuth {
+    max-width: 460px;
+    margin: 0 auto;
+}
+
+.formularioAuth h1 {
+    color: chocolate;
+}
+
+/* El cierre de sesión es un botón que debe verse como un enlace más
+ * dentro de la barra de navegación.
+ */
+.navbar .botonSalir {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    text-align: left;
+}
+
+/* ------------------------------------------------------------------
+ * Aviso temporal de registro e inicio de sesión
+ * ------------------------------------------------------------------ */
+.zonaToast {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 1080;
+    width: min(22rem, calc(100vw - 2rem));
+}
+
+.toastPasteleria {
+    background-color: #fff8e7;
+    border: 1px solid rgba(210, 105, 30, 0.45);
+    box-shadow: 0 0.5rem 1.5rem rgba(74, 43, 18, 0.25);
+}
+
+.toastPasteleria .toast-header {
+    background-color: chocolate;
+    color: bisque;
+}
+
+.toastPasteleria .toast-header .btn-close {
+    filter: invert(1);
+}
+
+/* ------------------------------------------------------------------
+ * Área de administración
+ * ------------------------------------------------------------------ */
+.layoutAdmin {
+    display: flex;
+    min-height: 100vh;
+    background-color: #ffe4ec;
+}
+
+.barraLateral {
+    position: sticky;
+    top: 0;
+    width: 240px;
+    height: 100vh;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+.barraLateral .navbar-brand {
+    margin-bottom: 1rem;
+    white-space: normal;
+}
+
+.barraLateral .navbar-nav {
+    flex-direction: column;
+    width: 100%;
+}
+
+.barraLateral .nav-link {
+    width: 100%;
+}
+
+.contenidoAdmin {
+    flex: 1;
+    min-width: 0;
+    padding: 1.5rem;
+}
+
+/* En pantallas pequeñas la barra lateral pasa a ser una barra superior. */
+@media (max-width: 768px) {
+    .layoutAdmin {
+        flex-direction: column;
+    }
+
+    .barraLateral {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .barraLateral .navbar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .barraLateral .nav-link {
+        width: auto;
+    }
 }

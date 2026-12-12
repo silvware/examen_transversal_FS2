@@ -2,13 +2,21 @@ import React from 'react';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import ReactDOM from 'react-dom/client';
 import './css/index.css';
-import PaginaInicio from './usr/inicio';
+import App from './App';
+import { AuthProvider } from './auth/AuthContext';
+import { ToastProvider } from './js/toast';
 import reportWebVitals from './reportWebVitals';
 
+// Único punto de montaje de la aplicación: todo el contenido (navbar + páginas)
+// se renderiza dentro de #root. Ya no se crean roots sueltos en cada página.
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <PaginaInicio />
+    <ToastProvider>
+      <AuthProvider>
+        <App />
+      </AuthProvider>
+    </ToastProvider>
   </React.StrictMode>
 );
 

@@ -1,17 +1,17 @@
-import {createRoot} from 'react-dom/client'
-import '../css/index.css'
-import UserNavBar from '../js/us_ui_'
-
-const sobreNosotros=(
-    <div>
-        <UserNavBar />
-        <>
-        </>
-        <h1>Sobre Nosotros</h1>
-    </div>
-);
-createRoot(document.getElementById('about_us')).render(
-    sobreNosotros
-)
-
-/*TODO: mejorar el codigo de esta pagina */
+/* Página "Sobre Nosotros" para el usuario. */
+export default function SobreNosotros() {
+    return (
+        <section>
+            <h1 className="mb-3">Sobre Nosotros</h1>
+            <p>
+                En Pastelería Mil Sabores creemos que cada celebración merece un postre
+                especial. Por eso horneamos todos los días con ingredientes frescos y
+                recetas tradicionales.
+            </p>
+            <p className="mb-0">
+                Nuestro objetivo es que cada cliente encuentre el sabor que busca y se
+                lleve un momento dulce a casa.
+            </p>
+        </section>
+    );
+}
